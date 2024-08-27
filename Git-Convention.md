@@ -1,7 +1,7 @@
 ### ① Issues
 - **제목 → labels: 구현 내용** <br>
 ex) Settings: vite-react 기본 세팅<html>
-- 내용 (todo 리스트)
+- **내용 (todo 리스트)**
 - [ ]  세부 구현 내용
 
 예) - [ ] vite react custom 기본 세팅 (완료시 - [x])
