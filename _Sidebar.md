@@ -4,9 +4,10 @@
   </ul>
 
 
-<h4>📕 Convention <br>
-<a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki/Convention#git-convention">1. Git convention</a>
-</h4>
+<h4>📕 Convention</h4>
+<ul>
+    <li><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki/Convention#git-convention">1. Git convention</a></li>
+</ul>
 
 <details>
 <summary><h4>📆 Daily Scrum</summary>
