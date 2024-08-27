@@ -1,6 +1,6 @@
 <h1><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki">5unwan🏋️‍♀️🚴‍♂️🏄🏊‍♂️🧗‍♀️</a></h1>
 
-<h3>📕 Git Convention</summary>
+<h3>📕 Git Convention</summary> </h3>
 <ol>
 <li><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki/Git-convention#-issues">Issues</a></li>
 <li><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki/Git-convention#-git-branch">Git Branch</a></li>
