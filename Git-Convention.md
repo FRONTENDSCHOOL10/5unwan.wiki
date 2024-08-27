@@ -16,8 +16,7 @@
 | 🔥 Remove | 파일 삭제 |
 | ⚙ Settings | 개발 환경 세팅 |
 - 작성 순서
-
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/267f9b1a-10ca-4342-89ea-7577b194ca80/d76cfea8-9d05-4d89-bf7e-7fce2f62040a/image.png)
+![image (5)](https://github.com/user-attachments/assets/7ea3c318-07cd-4177-b874-59f0ce47f7ae)
 ***
 
 ### ② Git Branch
