@@ -7,10 +7,8 @@
 
 #### 📕 Commit convention
 <details>
-<summary>List</summary>
-    <li><a href="">Branch</a></li>
+1. 
 </details>
-
 ### 📆 Daily Scrum
 
 <details>
