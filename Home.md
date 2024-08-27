@@ -1,25 +1,26 @@
 > ### 멋쟁이사자처럼 프론트엔드 스쿨 10기 파이널프로젝트 5조 _**오운완**_ wiki 입니다. 🏋️‍♀️🚴‍♂️🏄🏊‍♂️🧗‍♀️
 ***
-<table>
+<table style="width:100%; table-layout:fixed; text-align:center;">
   <tr>
-    <th>김현주</th>
-    <th>윤나래</th>
-    <th>용애경</th>
-    <th>정은선</th>
+    <th style="width:25%;">김현주</th>
+    <th style="width:25%;">윤나래</th>
+    <th style="width:25%;">용애경</th>
+    <th style="width:25%;">정은선</th>
   </tr>
   <tr>
-    <td>셀</td>
-    <td>셀</td>
-    <td></td>
-    <td></td>
+    <td style="text-align:center;">셀</td>
+    <td style="text-align:center;">셀</td>
+    <td style="text-align:center;"></td>
+    <td style="text-align:center;"></td>
   </tr>
   <tr>
-    <td>셀</td>
+    <td style="text-align:center;">셀</td>
     <td style="text-align:center;"><a href="https://github.com/yun-narae">https://github.com/yun-narae</a></td>
     <td style="text-align:center;"><a href="https://github.com/aekyung11">https://github.com/aekyung11</a></td>
-    <td></td>
+    <td style="text-align:center;"></td>
   </tr>
 </table>
+
 ***
 ## 🛠️Skill
 <img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black"> <img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
