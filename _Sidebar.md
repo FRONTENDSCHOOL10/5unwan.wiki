@@ -3,9 +3,10 @@
 
 
 <h4>📕 Convention</h4>
-<ul>
+<ol>
     <li><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki/Convention#git-convention">1. Git convention</a></li>
-</ul>
+</ol>
+
 
 <details>
 <summary><h4>📆 Daily Scrum</summary>
