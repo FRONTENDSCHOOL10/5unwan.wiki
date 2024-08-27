@@ -3,13 +3,12 @@
     <li><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki">🏋️‍♀️🚴‍♂️🏄🏊‍♂️🧗‍♀️</a></li>
   </ul>
 
-***
+
 
 # 📕 Commit convention
 <details>
 <summary>List</summary>
 
-***
 
 # 📆 Daily Scrum
 
