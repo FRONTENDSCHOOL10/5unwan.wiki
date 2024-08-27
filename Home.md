@@ -2,8 +2,8 @@
 ***
 | 김현주 | 윤나래 | 용애경 | 정은선 |
 |---|---|---|---|
-| 셀 | 셀 | <img width="200" src="http://gstatic.com/webp/gallery/4.jpg">| |
-| 셀 | 셀 |https://github.com/aekyung11| |
+| 셀 | 셀 | <div style="text-align:center;"><img width="200" src="http://gstatic.com/webp/gallery/4.jpg"></div> | |
+| 셀 | 셀 | <div style="text-align:center;"><a href="https://github.com/aekyung11">https://github.com/aekyung11</a></div> | |
 
 ***
 ## 🛠️Skill
