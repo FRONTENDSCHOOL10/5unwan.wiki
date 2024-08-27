@@ -6,14 +6,14 @@
 
 
 <details>
-<summary> ### 📕 Commit convention</summary>
+<summary><h4>📕 Commit convention</summary>
 <div markdown="1">
 1. 커밋 규칙에 대한 내용을 여기에 작성하세요.
 </div>
 </details>
 
 <details>
-<summary> ### 📆 Daily Scrum</summary>
+<summary><h4>📆 Daily Scrum</summary>
 <div markdown="1">
 - [[2024-09-02(월)|2024-09-02(월)]] <br>
 - [[2024-09-03(화)|2024-09-03(화)]] <br>
