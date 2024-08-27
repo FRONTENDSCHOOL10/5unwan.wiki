@@ -2,7 +2,7 @@
 <a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki">🏋️‍♀️🚴‍♂️🏄🏊‍♂️🧗‍♀️</a></h1>
 
 
-<h3>📕 Convention</h4>
+<h4>📕 Convention</h4>
 <ol>
     <li><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki/Convention#git-convention">Git convention</a></li>
 </ol>
@@ -10,7 +10,7 @@
 
 
 <details>
-<summary><h3>📆 Daily Scrum</summary>
+<summary><h4>📆 Daily Scrum</summary>
 <div markdown="1">
 - [[2024-09-02(월)|2024-09-02(월)]] <br>
 - [[2024-09-03(화)|2024-09-03(화)]] <br>
