@@ -2,8 +2,8 @@
 ***
 |[김현주]|[윤나래](https://github.com/yun-narae)|[용애경](https://github.com/aekyung11)|[정은선](https://github.com/arayofseonshine)|
 |:---:|:---:|:---:|:---:|
-|||
-|팀원(스크럽마스터)|팀원|팀장|팀원|
+|사진|사진|사진|사진|
+|팀원<br>(스크럽마스터)|팀원|팀장|팀원|
 ***
 ## 🛠️Skill
 <img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black"> <img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
