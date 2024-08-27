@@ -15,7 +15,9 @@
 | 💄 Style | UI/스타일 파일 추가 및 수정 |
 | 🔥 Remove | 파일 삭제 |
 | ⚙ Settings | 개발 환경 세팅 |
+- 작성 순서
 
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/267f9b1a-10ca-4342-89ea-7577b194ca80/d76cfea8-9d05-4d89-bf7e-7fce2f62040a/image.png)
 ***
 
 ### ② Git Branch
