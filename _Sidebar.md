@@ -4,8 +4,8 @@
   </ul>
 
 
-<h4>📕 Commit convention
-
+<h4>📕 Convention
+[1. Git convention](https://github.com/FRONTENDSCHOOL10/5unwan/wiki/Convention#git-convention)
 
 
 <details>
