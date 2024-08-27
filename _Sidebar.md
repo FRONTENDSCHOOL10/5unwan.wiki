@@ -1,6 +1,6 @@
 <h1>5unwan</h1>
   <ul>
-    <li><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki">👨‍👨‍👧‍👦</a></li>
+    <li><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki">🏋️‍♀️🚴‍♂️🏄🏊‍♂️🧗‍♀️</a></li>
   </ul>
 
 # 📆 Daily Scrum
