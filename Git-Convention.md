@@ -23,12 +23,12 @@
 
 - **feature/기능/ 해당 개발자 이름**
 
-ex ) 사자가 로그인페이지를 만드는 브랜치 : feature/login/Login
+ex) 김현주가 로그인페이지를 만드는 브랜치 : feature/login/kim
 
 ***
 
 ### ③ Git Commit
-- 커밋종류: 커밋 내용
+- **커밋종류: 커밋 내용**
 
 Feat: | 새로운 기능 추가
 -- | --
