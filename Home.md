@@ -17,10 +17,10 @@
       <td style="text-align:center;">셀</td>
     </tr>
     <tr>
-      <td style="text-align:center;">셀</td>
-      <td style="text-align:center;">셀</td>
-      <td style="text-align:center;">셀</td>
-      <td style="text-align:center;">셀</td>
+      <td style="text-align:center;">팀원/스크럽마스터</td>
+      <td style="text-align:center;">팀원</td>
+      <td style="text-align:center;">조장</td>
+      <td style="text-align:center;">팀원</td>
     </tr>
   </tbody>
 </table>
