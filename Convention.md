@@ -17,6 +17,8 @@
 | 🔥 Remove | 파일 삭제 |
 | ⚙ Settings | 개발 환경 세팅 |
 
+***
+
 ### ② Git Branch
 
 - **feature/기능/ 해당 개발자 이름**
@@ -24,7 +26,6 @@
 ex ) 사자가 로그인페이지를 만드는 브랜치 : feature/login/Login
 
 ***
-
 
 ### ③ Git Commit
 
