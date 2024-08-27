@@ -1,14 +1,14 @@
 <h1><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki">5unwan🏋️‍♀️🚴‍♂️🏄🏊‍♂️🧗‍♀️</a></h1>
 
 <details>
-<summary><h4 style="margin-bottom: 5px;">📕 Convention</h4></summary>
+<summary style="margin-bottom: 0; padding-bottom: 0;"><h4>📕 Convention</h4></summary>
 <ol>
 <li><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki/Convention#git-convention">Git convention</a></li>
 </ol>
 </details>
 
 <details>
-<summary><h4 style="margin-top: 5px;">📆 Daily Scrum</h4></summary>
+<summary style="margin-top: 0; padding-top: 0;"><h4>📆 Daily Scrum</h4></summary>
 <div markdown="1">
 - [[2024-09-02(월)|2024-09-02(월)]] <br>
 - [[2024-09-03(화)|2024-09-03(화)]] <br>
