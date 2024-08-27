@@ -6,9 +6,7 @@
 
 
 #### 📕 Commit convention
-<details>
-1. 
-</details>
+1.
 
 ### 📆 Daily Scrum
 
