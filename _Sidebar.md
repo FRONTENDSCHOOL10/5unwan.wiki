@@ -11,7 +11,6 @@
 
 
 ***
-
 <details>
 <summary><h3>📆 Daily Scrum</h3></summary>
 <div markdown="1">
