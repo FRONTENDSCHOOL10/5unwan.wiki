@@ -3,10 +3,10 @@
 <table style="width:100%; table-layout:fixed; text-align:center;">
   <thead>
     <tr>
-      <th style="width:25%;">김현주</th>
-      <th style="width:25%;">윤나래</th>
-      <th style="width:25%;">용애경</th>
-      <th style="width:25%;">정은선</th>
+      <th style="width:25%;"><a href="">김현주</th>
+      <th style="width:25%;"><a href="https://github.com/yun-narae">윤나래</th>
+      <th style="width:25%;"><a href="https://github.com/aekyung11">용애경</th>
+      <th style="width:25%;"><a href="https://github.com/arayofseonshine">정은선</th>
     </tr>
   </thead>
   <tbody>
@@ -18,9 +18,9 @@
     </tr>
     <tr>
       <td style="text-align:center;">셀</td>
-      <td style="text-align:center;"><a href="https://github.com/yun-narae">https://github.com/yun-narae</a></td>
-      <td style="text-align:center;"><a href="https://github.com/aekyung11">https://github.com/aekyung11</a></td>
-      <td style="text-align:center;"><a href="https://github.com/arayofseonshine">https://github.com/arayofseonshine</a></td>
+      <td style="text-align:center;">셀</td>
+      <td style="text-align:center;">셀</td>
+      <td style="text-align:center;">셀</td>
     </tr>
   </tbody>
 </table>
