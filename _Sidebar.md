@@ -5,10 +5,11 @@
 
 
 
-### 📕 Commit convention
+#### 📕 Commit convention
 <details>
 <summary>List</summary>
     <li><a href="">Branch</a></li>
+</details>
 
 ### 📆 Daily Scrum
 
