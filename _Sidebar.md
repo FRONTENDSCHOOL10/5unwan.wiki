@@ -10,8 +10,9 @@
 </ol>
 
 
+
+<h1>Scrum</h1>
 <details>
-<h1>Scrum
 <summary>📆 Daily Scrum</summary>
 <div markdown="1">
 - [[2024-09-02(월)|2024-09-02(월)]] <br>
