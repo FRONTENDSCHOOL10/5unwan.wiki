@@ -3,7 +3,7 @@
 |[김현주](https://github.com/hyesom2)|[윤나래](https://github.com/yun-narae)|[용애경](https://github.com/aekyung11)|[정은선](https://github.com/arayofseonshine)|
 |:---:|:---:|:---:|:---:|
 |사진|<img src="https://github.com/user-attachments/assets/c50472e2-cfbc-4454-8d2b-9b21e7a6f282" width="100">|사진|<img src="https://github.com/user-attachments/assets/6262b01f-253f-4ebc-96f4-a62525947566" width="100">|
-|팀원<br>(스크럽마스터)|팀원|팀장|팀원|
+|팀원<br>스크럽마스터|팀원|팀장|팀원|
 ***
 ## 🛠️Skill
 <img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black"> <img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
