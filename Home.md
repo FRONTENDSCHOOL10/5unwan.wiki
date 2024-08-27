@@ -1,9 +1,26 @@
 > ### 멋쟁이사자처럼 프론트엔드 스쿨 10기 파이널프로젝트 5조 _**오운완**_ wiki 입니다. 🏋️‍♀️🚴‍♂️🏄🏊‍♂️🧗‍♀️
 ***
-| 김현주 | 윤나래 | 용애경 | 정은선 |
-|---|---|---|---|
-| 셀 | 셀 | <div style="text-align:center;"><img width="200" src="http://gstatic.com/webp/gallery/4.jpg"></div> | |
-| 셀 | 셀 | <div style="text-align:center;"><a href="https://github.com/aekyung11">https://github.com/aekyung11</a></div> | |
+<table>
+  <tr>
+    <th>김현주</th>
+    <th>윤나래</th>
+    <th>용애경</th>
+    <th>정은선</th>
+  </tr>
+  <tr>
+    <td>셀</td>
+    <td>셀</td>
+    <td style="text-align:center;"><img width="200" src="http://gstatic.com/webp/gallery/4.jpg"></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>셀</td>
+    <td>셀</td>
+    <td style="text-align:center;"><a href="https://github.com/aekyung11">https://github.com/aekyung11</a></td>
+    <td></td>
+  </tr>
+</table>
+
 
 ***
 ## 🛠️Skill
