@@ -8,9 +8,6 @@
 </ol>
 </details>
 
-
-
-
 <details>
 <summary><h4>📆 Daily Scrum</summary>
 <div markdown="1">
