@@ -1,6 +1,6 @@
 <h1><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki">5unwan🏋️‍♀️🚴‍♂️🏄🏊‍♂️🧗‍♀️</a></h1>
 
-<h3>🎈 Team Rules </h3>
+<h3><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki/Team-Rules">🎈 Team Rules</a></h3>
 
 <h3>📕 Git Convention</summary> </h3>
 <ol>
