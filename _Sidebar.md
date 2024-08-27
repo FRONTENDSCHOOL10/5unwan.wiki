@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki">5unwan 🏋️‍♀️🚴‍♂️🏄🏊‍♂️🧗‍♀️</a></h1>
+<h1><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki">5unwan🏋️‍♀️🚴‍♂️🏄🏊‍♂️🧗‍♀️</a></h1>
 
 
 <h4>📕 Convention</h4>
