@@ -4,13 +4,11 @@
   </ul>
 
 
-
-<details>
 <h3>📕 Commit convention
 <div markdown="1">
 1. 커밋 규칙에 대한 내용을 여기에 작성하세요.
 </div>
-</details>
+
 
 <details>
 <summary><h3>📆 Daily Scrum</summary>
