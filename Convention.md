@@ -1,5 +1,5 @@
 ## Git convention
-#### ① Issues
+### ① Issues
 - 제목 → labels: 구현 내용
 예) Settings: vite-react 기본 세팅<html>
 - 내용 (todo 리스트)
@@ -17,14 +17,14 @@
 | 🔥 Remove | 파일 삭제 |
 | ⚙ Settings | 개발 환경 세팅 |
 
-#### ② Git Branch
+### ② Git Branch
 
 - **feature/기능/ 해당 개발자 이름**
 
 ex ) 사자가 로그인페이지를 만드는 브랜치 : feature/login/Login
 
 
-#### ③ Git Commit
+### ③ Git Commit
 
 - **커밋 메세지 + 이슈번호**
 
