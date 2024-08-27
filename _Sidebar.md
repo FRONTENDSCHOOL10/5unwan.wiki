@@ -4,7 +4,7 @@
 
 <h4>📕 Convention</h4>
 <ol>
-    <li><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki/Convention#git-convention">1. Git convention</a></li>
+    <li><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki/Convention#git-convention">Git convention</a></li>
 </ol>
 
 
