@@ -15,7 +15,7 @@
   </tr>
   <tr>
     <td>셀</td>
-    <td>https://github.com/aekyung11</td>
+    <td style="text-align:center;"><a href="https://github.com/yun-narae">https://github.com/yun-narae</a></td>
     <td style="text-align:center;"><a href="https://github.com/aekyung11">https://github.com/aekyung11</a></td>
     <td></td>
   </tr>
