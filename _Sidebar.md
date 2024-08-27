@@ -1,5 +1,8 @@
 <h1><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki">5unwan🏋️‍♀️🚴‍♂️🏄🏊‍♂️🧗‍♀️</a></h1>
 
+<h1>📌 Links
+- notion
+
 <h1><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki/Team-Rules">🎈 Team Rules</a></h1>
 
 <h1><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki/Git-Convention">📕 Git Convention</a></h1>
