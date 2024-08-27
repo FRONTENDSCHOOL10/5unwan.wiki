@@ -1,5 +1,5 @@
 <h1>5unwan</h1>
-    <li><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki">🏋️‍♀️🚴‍♂️🏄🏊‍♂️🧗‍♀️</a></li>
+<h2><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki">🏋️‍♀️🚴‍♂️🏄🏊‍♂️🧗‍♀️</a></h2>
 
 
 <h4>📕 Convention</h4>
