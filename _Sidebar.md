@@ -6,7 +6,7 @@
 
 
 <details>
-<summary> #### 📕 Commit convention</summary>
+<summary> ### 📕 Commit convention</summary>
 <div markdown="1">
 1. 커밋 규칙에 대한 내용을 여기에 작성하세요.
 </div>
