@@ -28,7 +28,6 @@ ex ) 사자가 로그인페이지를 만드는 브랜치 : feature/login/Login
 ***
 
 ### ③ Git Commit
-<h2>Git Commit</h2>
 <ul>
 <li><strong>커밋종류: 커밋 내용</strong></li>
 </ul>
@@ -50,4 +49,4 @@ Build: | 새로운 라이브러리 혹은 패키지
 
 
 ex ) 어떤 파일을 삭제했을 때 ⇒ Remove: 로그인페이지 파일 삭제
-<!-- notionvc: 12e950dc-6d23-479a-a1e7-218de1f0e300 --><!--EndFragment-->
+![image (6)](https://github.com/user-attachments/assets/6a8f15b2-9904-43a8-8b57-d80ec7ddcf1b)
