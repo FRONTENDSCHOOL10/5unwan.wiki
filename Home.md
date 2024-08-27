@@ -1,8 +1,7 @@
 > ### 멋쟁이사자처럼 프론트엔드 스쿨 10기 파이널프로젝트 5조 _**오운완**_ wiki 입니다. 🏋️‍♀️🚴‍♂️🏄🏊‍♂️🧗‍♀️
 ***
 |[김현주]|[윤나래](https://github.com/yun-narae)|[용애경](https://github.com/aekyung11)|[정은선](https://github.com/arayofseonshine)|
-|:---|:---:|---:|---:|
-|Center|Center|Center|Center|
+|:---:|:---:|:---:|:---:|
 |||
 |팀원(스크럽마스터)|팀원|팀장|팀원|
 ***
