@@ -1,25 +1,30 @@
 > ### 멋쟁이사자처럼 프론트엔드 스쿨 10기 파이널프로젝트 5조 _**오운완**_ wiki 입니다. 🏋️‍♀️🚴‍♂️🏄🏊‍♂️🧗‍♀️
 ***
 <table style="width:100%; table-layout:fixed; text-align:center;">
-  <tr>
-    <th style="width:25%;">김현주</th>
-    <th style="width:25%;">윤나래</th>
-    <th style="width:25%;">용애경</th>
-    <th style="width:25%;">정은선</th>
-  </tr>
-  <tr>
-    <td style="text-align:center;">셀</td>
-    <td style="text-align:center;">셀</td>
-    <td style="text-align:center;"></td>
-    <td style="text-align:center;"></td>
-  </tr>
-  <tr>
-    <td style="text-align:center;">셀</td>
-    <td style="text-align:center;"><a href="https://github.com/yun-narae">https://github.com/yun-narae</a></td>
-    <td style="text-align:center;"><a href="https://github.com/aekyung11">https://github.com/aekyung11</a></td>
-    <td style="text-align:center;"><a href="https://github.com/arayofseonshine">https://github.com/arayofseonshine</a></td>
-  </tr>
+  <thead>
+    <tr>
+      <th style="width:25%;">김현주</th>
+      <th style="width:25%;">윤나래</th>
+      <th style="width:25%;">용애경</th>
+      <th style="width:25%;">정은선</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align:center;">셀</td>
+      <td style="text-align:center;">셀</td>
+      <td style="text-align:center;">셀</td>
+      <td style="text-align:center;">셀</td>
+    </tr>
+    <tr>
+      <td style="text-align:center;">셀</td>
+      <td style="text-align:center;"><a href="https://github.com/yun-narae">https://github.com/yun-narae</a></td>
+      <td style="text-align:center;"><a href="https://github.com/aekyung11">https://github.com/aekyung11</a></td>
+      <td style="text-align:center;"><a href="https://github.com/arayofseonshine">https://github.com/arayofseonshine</a></td>
+    </tr>
+  </tbody>
 </table>
+
 
 ***
 ## 🛠️Skill
