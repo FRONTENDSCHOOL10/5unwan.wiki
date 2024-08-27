@@ -1,8 +1,8 @@
 <h1><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki">5unwan🏋️‍♀️🚴‍♂️🏄🏊‍♂️🧗‍♀️</a></h1>
 
-<h3><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki/Team-Rules">🎈 Team Rules</a></h3>
+<h1><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki/Team-Rules">🎈 Team Rules</a></h3>
 
-<h3><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki/Git-Convention">📕 Git Convention</a></h3>
+<h1><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki/Git-Convention">📕 Git Convention</a></h3>
 <ol>
 <li><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki/Git-convention#-issues">Issues</a></li>
 <li><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki/Git-convention#-git-branch">Git Branch</a></li>
