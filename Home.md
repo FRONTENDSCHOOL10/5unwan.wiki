@@ -5,34 +5,6 @@
 |Center|Center|Center|Center|
 |||
 |팀원(스크럽마스터)|팀원|팀장|팀원|
-
-
-<table style="width:100%; table-layout:fixed; text-align:center;">
-  <thead>
-    <tr>
-      <th style="width:25%;"><a href="">김현주</th>
-      <th style="width:25%;"><a href="https://github.com/yun-narae">윤나래</th>
-      <th style="width:25%;"><a href="https://github.com/aekyung11">용애경</th>
-      <th style="width:25%;"><a href="https://github.com/arayofseonshine">정은선</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td style="text-align:center;"></td>
-      <td style="text-align:center;"></td>
-      <td style="text-align:center;"></td>
-      <td style="text-align:center;"></td>
-    </tr>
-    <tr>
-      <td style="text-align:center;">팀원/스크럽마스터</td>
-      <td style="text-align:center;">팀원</td>
-      <td style="text-align:center;">팀장</td>
-      <td style="text-align:center;">팀원</td>
-    </tr>
-  </tbody>
-</table>
-
-
 ***
 ## 🛠️Skill
 <img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black"> <img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
