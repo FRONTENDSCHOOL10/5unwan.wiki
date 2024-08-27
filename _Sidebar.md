@@ -9,6 +9,7 @@
 <details>
 1. 
 </details>
+
 ### 📆 Daily Scrum
 
 <details>
