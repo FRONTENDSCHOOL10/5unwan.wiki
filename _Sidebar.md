@@ -1,14 +1,12 @@
 <h1><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki">5unwan🏋️‍♀️🚴‍♂️🏄🏊‍♂️🧗‍♀️</a></h1>
 
-
-<details>
-<summary><h4>📕 Git Convention</summary>
+<h4>📕 Git Convention</summary>
 <ol>
 <li><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki/Git-convention#-issues">Issues</a></li>
 <li><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki/Git-convention#-git-branch">Git Branch</a></li>
 <li><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki/Git-convention#-git-commit">Git Commit</a></li>
 </ol>
-</details>
+
 
 <details>
 <summary><h4>📆 Daily Scrum</summary>
