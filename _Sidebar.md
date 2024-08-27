@@ -2,7 +2,7 @@
 
 
 <details>
-<summary><h4>📕 Convention</summary>
+<summary><h4>📕 Git Convention</summary>
 <ol>
 <li><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki/Convention#git-convention">Git convention</a></li>
 </ol>
