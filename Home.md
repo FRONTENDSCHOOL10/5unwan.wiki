@@ -2,7 +2,8 @@
 ***
 |[김현주](https://github.com/hyesom2)|[윤나래](https://github.com/yun-narae)|[용애경](https://github.com/aekyung11)|[정은선](https://github.com/arayofseonshine)|
 |:---:|:---:|:---:|:---:|
-|<img src="https://github.com/user-attachments/assets/6262b01f-253f-4ebc-96f4-a62525947566" width="100">|사진|사진|사진|
+|<img src="https://github.com/user-attachments/assets/6262b01f-253f-4ebc-96f4-a62525947566" width="100">|<img src="https://github.com/user-attachments/assets/9f309a49-0026-48e3-af36-4dcfe60a99ea" width="100">
+|사진|사진|
 |팀원<br>(스크럽마스터)|팀원|팀장|팀원|
 ***
 ## 🛠️Skill
