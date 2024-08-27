@@ -11,7 +11,8 @@
 
 
 <details>
-<summary><h1>📆 Daily Scrum</h1></summary>
+<h1>Scrum
+<summary>📆 Daily Scrum</summary>
 <div markdown="1">
 - [[2024-09-02(월)|2024-09-02(월)]] <br>
 - [[2024-09-03(화)|2024-09-03(화)]] <br>
