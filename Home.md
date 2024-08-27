@@ -18,8 +18,8 @@
 ||26|27|28|29|30|31
 |1|[2](https://github.com/FRONTENDSCHOOL10/5unwan/wiki/2024-09-02%28%EC%9B%94%29)|[3](https://github.com/FRONTENDSCHOOL10/5unwan/wiki/2024-09-03%28%ED%99%94%29)|[4](https://github.com/FRONTENDSCHOOL10/5unwan/wiki/2024-09-04%28%EC%88%98%29)|[5](https://github.com/FRONTENDSCHOOL10/5unwan/wiki/2024-09-05%28%EB%AA%A9%29)|6|7
 |8|[9](https://github.com/FRONTENDSCHOOL10/5unwan/wiki/2024-09-09%28%EC%9B%94%29)|[10](https://github.com/FRONTENDSCHOOL10/5unwan/wiki/2024-09-10%28%ED%99%94%29)|[11](https://github.com/FRONTENDSCHOOL10/5unwan/wiki/2024-09-11%28%EC%88%98%29)|[12](https://github.com/FRONTENDSCHOOL10/5unwan/wiki/2024-09-12%28%EB%AA%A9%29)|13|14
-|15|16|17|18|19|20|21
-|22|23|24|25|
+|15|16|17|18|[19](https://github.com/FRONTENDSCHOOL10/5unwan/wiki/2024-09-19%28%EB%AA%A9%29)|[20](https://github.com/FRONTENDSCHOOL10/5unwan/wiki/2024-09-20%28%EA%B8%88%29)|21
+|[22](https://github.com/FRONTENDSCHOOL10/5unwan/wiki/2024-09-23%28%EC%9B%94%29)|[23](https://github.com/FRONTENDSCHOOL10/5unwan/wiki/2024-09-24%28%ED%99%94%29)|24|25|
 
 ## 💻 개발 명세서
 https://docs.google.com/spreadsheets/d/1OUPlYxzyoDNHWfHSkrM8sFl4TvCooJBKD-qbTJW1juc/edit?gid=0#gid=0
