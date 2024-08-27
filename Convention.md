@@ -1,4 +1,5 @@
-## ① Issues
+## Git Convention
+① Issues
 - 제목 → labels: 구현 내용
 예) Settings: vite-react 기본 세팅<html>
 - 내용 (todo 리스트)
