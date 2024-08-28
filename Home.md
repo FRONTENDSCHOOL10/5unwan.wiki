@@ -4,19 +4,19 @@
 
 ## 📍 프로젝트 소개
 
-## 📍 팀 소개
-#### 🚩 팀 목표
+## 👩‍👩‍👧‍👧 팀 소개
+#### 🎯 팀 목표
  - ✨건강이 최우선✨
  - 완성도 있는 프로젝트
  - 포기하지 않기
 
-## 📍 팀원 소개
+## 👩‍👩‍👧‍👧 팀원 소개
 |[용애경](https://github.com/aekyung11)|[김현주](https://github.com/hyesom2)|[윤나래](https://github.com/yun-narae)|[정은선](https://github.com/arayofseonshine)|
 |:---:|:---:|:---:|:---:|
 |<img src="https://github.com/user-attachments/assets/93763a15-52e4-4ab1-9e74-be180cb6000b" width="100">|<img src="https://github.com/user-attachments/assets/ccec3365-5b80-43a8-afce-250f67d88b08" width="100">|<img src="https://github.com/user-attachments/assets/c50472e2-cfbc-4454-8d2b-9b21e7a6f282" width="100">|<img src="https://github.com/user-attachments/assets/6262b01f-253f-4ebc-96f4-a62525947566" width="100">|
 |PO|SM|팀원|팀원|
 
-#### 🚩 개인 목표
+#### 🎯 개인 목표
 |5unwan|목표|
 |:---:|:---|
 |용애경|한층 성장하기! 맡은 페이지 확실히 구현하기! 양보다는 질! 리액트 완벽 이해하기!|
@@ -24,7 +24,7 @@
 |윤나래|다양한 툴을 써보고, 리액트와 친해지기!|
 |정은선|리액트 이해하여 내 것으로 만들기!|
 
-## 📍 Tech Stack
+## 🛠️ Tech Stack
 |Category|Tools|
 |:---:|:---|
 |Language|<img src="https://img.shields.io/badge/typescript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"> <img src="https://img.shields.io/badge/html5-E34F26?style=for-the-badge&logo=html5&logoColor=white">| 
@@ -43,7 +43,7 @@
 |Design|<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=Figma&logoColor=white"/>|
 |Team Collaboration|<img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=Discord&logoColor=white"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=GitHub&logoColor=white"> <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=Notion&logoColor=white">|
 
-## 📍 Daily Scrum
+## 🗓️ Daily Scrum
 일|월|화|수|목|금|토
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 ||26|27|28|29|30|31
