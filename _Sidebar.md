@@ -2,7 +2,10 @@
 
 <h1>📌 Links</h1>
 <ul>
-  <li><a href="https://www.notion.so/5-5-ab3a0e8719d346808ab95b5544c3cf0a">🗂️ notion</a></li>
+  <li><a href="https://www.notion.so/5-5-ab3a0e8719d346808ab95b5544c3cf0a">🗂️ Notion</a></li>
+</ul>
+<ul>
+  <li><a href="https://github.com/FRONTENDSCHOOL10/5unwan">🧷 Repositories</a></li>
 </ul>
 
 <h1><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki/Team-Rules">🎈 Team Rules</a></h1>
