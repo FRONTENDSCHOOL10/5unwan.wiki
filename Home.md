@@ -7,9 +7,9 @@
 |<img src="https://github.com/user-attachments/assets/93763a15-52e4-4ab1-9e74-be180cb6000b" width="100">|<img src="https://github.com/user-attachments/assets/ccec3365-5b80-43a8-afce-250f67d88b08" width="100">|<img src="https://github.com/user-attachments/assets/c50472e2-cfbc-4454-8d2b-9b21e7a6f282" width="100">|<img src="https://github.com/user-attachments/assets/6262b01f-253f-4ebc-96f4-a62525947566" width="100">|
 |PO|SM|팀원|팀원|
 
-# 팀 목표
+## 팀 목표
 
-# 개인 목표
+## 개인 목표
 
 ## 🛠️Skill
 <img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black"> <img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
