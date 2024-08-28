@@ -25,8 +25,7 @@
 ## 🛠️ Tech Stack
 #### Language
 #### DB
-#### IDE
-<img src="https://img.shields.io/badge/VisualStudioCode-00A2FF?style=for-the-badge"/> <br>
+#### IDE <img src="https://img.shields.io/badge/VisualStudioCode-00A2FF?style=for-the-badge"/> <br>
 #### Styling
 #### FrameWork
 #### Build
