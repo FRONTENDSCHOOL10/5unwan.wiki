@@ -25,15 +25,15 @@
 ## 🛠️ Tech Stack
 #### Language
 #### DB
-<img src="https://img.shields.io/badge/POCKETBASE-B8DBE4?style=for-the-badge&logo=pocketbase&logoColor=black">
+<img src="https://img.shields.io/badge/POCKETBASE-B8DBE4?style=for-the-badge&logo=pocketbase&logoColor=black"> <br>
 #### IDE
 <img src="https://img.shields.io/badge/VisualStudioCode-00A2FF?style=for-the-badge"/> <br>
 #### Styling
-<img src="https://img.shields.io/badge/cssmodules-000000?style=for-the-badge&logo=cssmodules&logoColor=white"> 
+<img src="https://img.shields.io/badge/cssmodules-000000?style=for-the-badge&logo=cssmodules&logoColor=white"> <br>
 #### FrameWork
 #### Build
 #### Library
-<img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black"><img src="https://github.com/user-attachments/assets/c619fc44-883a-4219-8503-1e3c8727ab60" height="30">
+<img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black"><img src="https://github.com/user-attachments/assets/c619fc44-883a-4219-8503-1e3c8727ab60" height="30"> <br>
 
 #### Routing
 #### Code Analysis Tool 
@@ -42,7 +42,7 @@
 #### Deployment
 #### API
 #### Design
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=Figma&logoColor=white"/>
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=Figma&logoColor=white"/> 
 
 
 <br>
