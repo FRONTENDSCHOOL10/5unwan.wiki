@@ -24,7 +24,7 @@
 
 ## 🛠️ Tech Stack
 |Category|Tools|
-|:---:|:---:|
+|:---:|:---|
 |Language|<img src="https://img.shields.io/badge/typescript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"> <img src="https://img.shields.io/badge/html5-E34F26?style=for-the-badge&logo=html5&logoColor=white">| 
 |DB|<img src="https://img.shields.io/badge/POCKETBASE-B8DBE4?style=for-the-badge&logo=pocketbase&logoColor=black">|
 |IDE|<img src="https://img.shields.io/badge/VisualStudioCode-00A2FF?style=for-the-badge"/>|
