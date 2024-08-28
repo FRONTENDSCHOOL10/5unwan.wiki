@@ -11,8 +11,14 @@
 
 ## 팀 목표
 1. 건강 챙기기 
+2. 프로젝트 완성도 
+3. 포기하지 않기
 
 ## 개인 목표
+* 용애경
+ 1. 
+ 2. 
+
 
 ## 🛠️Skill
 <img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black"> <img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
