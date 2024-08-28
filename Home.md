@@ -1,6 +1,8 @@
 > ### 멋쟁이사자처럼 프론트엔드 스쿨 10기 파이널프로젝트 5조 _**💪🏻오운완**_ wiki 입니다. 
 
 ***
+## 프로젝트 소개
+
 ## 팀원 구성
 |[용애경](https://github.com/aekyung11)|[김현주](https://github.com/hyesom2)|[윤나래](https://github.com/yun-narae)|[정은선](https://github.com/arayofseonshine)|
 |:---:|:---:|:---:|:---:|
