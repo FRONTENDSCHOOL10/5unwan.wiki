@@ -25,19 +25,27 @@
 ## 🛠️ Tech Stack
 #### Language
 #### DB
-#### IDE  <img src="https://img.shields.io/badge/VisualStudioCode-00A2FF?style=for-the-badge"/> <br>
-#### Styling  <img src="https://img.shields.io/badge/cssmodules-000000?style=for-the-badge&logo=cssmodules&logoColor=white"> 
+<img src="https://img.shields.io/badge/POCKETBASE-B8DBE4?style=for-the-badge&logo=pocketbase&logoColor=black">
+#### IDE
+<img src="https://img.shields.io/badge/VisualStudioCode-00A2FF?style=for-the-badge"/> <br>
+#### Styling
+<img src="https://img.shields.io/badge/cssmodules-000000?style=for-the-badge&logo=cssmodules&logoColor=white"> 
 #### FrameWork
 #### Build
-#### Library  <img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black"><img src="https://github.com/user-attachments/assets/c619fc44-883a-4219-8503-1e3c8727ab60" height="30">
+#### Library
+<img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black"><img src="https://github.com/user-attachments/assets/c619fc44-883a-4219-8503-1e3c8727ab60" height="30">
 
 #### Routing
 #### Code Analysis Tool 
+#### Project Management
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=Git&logoColor=white"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=GitHub&logoColor=white"> <br>
 #### Deployment
 #### API
 #### Design
-<img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-<img src="https://img.shields.io/badge/POCKETBASE-B8DBE4?style=for-the-badge&logo=pocketbase&logoColor=black"> <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=Figma&logoColor=white"/> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=Git&logoColor=white"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=GitHub&logoColor=white"> <br>
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=Figma&logoColor=white"/>
+
+
+<br>
 
 ## 🛠️Team Collaboration Tool
 <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=Discord&logoColor=white"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=GitHub&logoColor=white"> <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=Notion&logoColor=white"> <br>
