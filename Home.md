@@ -24,7 +24,7 @@
 
 ## 🛠️ Tech Stack
 #### Language
-<img src="https://img.shields.io/badge/typescript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"> <img src="https://img.shields.io/badge/html5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
+<img src="https://img.shields.io/badge/typescript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"> <img src="https://img.shields.io/badge/html5-E34F26?style=for-the-badge&logo=html5&logoColor=white"> <br>
 #### DB
 <img src="https://img.shields.io/badge/POCKETBASE-B8DBE4?style=for-the-badge&logo=pocketbase&logoColor=black"> <br>
 #### IDE
@@ -33,7 +33,7 @@
 <img src="https://img.shields.io/badge/cssmodules-000000?style=for-the-badge&logo=cssmodules&logoColor=white"> <br>
 #### FrameWork
 #### Build
-<img src="https://img.shields.io/badge/vite-646CFF?style=for-the-badge&logo=vite&logoColor=white">
+<img src="https://img.shields.io/badge/vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"> <br>
 #### Library
 <img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black"><img src="https://github.com/user-attachments/assets/c619fc44-883a-4219-8503-1e3c8727ab60" height="30"> <br>
 
