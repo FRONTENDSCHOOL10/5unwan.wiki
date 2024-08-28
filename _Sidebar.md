@@ -7,6 +7,10 @@
 <ul>
   <li><a href="https://github.com/FRONTENDSCHOOL10/5unwan">🧷 Repositories</a></li>
 </ul>
+<ul>
+  <li><a href="https://www.figma.com/design/Qz5vn2C4qWyOOfHCEMGxxK/%EC%98%A4%EC%9A%B4%EC%99%84_final?node-id=0-1&t=5xzo328xWN89k9pg-0">🖌️ Figma</a></li>
+</ul>
+
 
 <h1><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki/Team-Rules">🎈 Team Rules</a></h1>
 
