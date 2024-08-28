@@ -45,7 +45,7 @@
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=Git&logoColor=white"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=GitHub&logoColor=white"> <br>
 #### Deployment
 #### API
-<img src="https://img.shields.io/badge/kakao-FFCD00?style=for-the-badge&logo=kakao&logoColor=white"> <br>
+<img src="https://img.shields.io/badge/kakao-FFCD00?style=for-the-badge&logo=kakaomap&logoColor=black"> <br>
 #### Design
 <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=Figma&logoColor=white"/> <br>
 #### Team Collaboration Tool
