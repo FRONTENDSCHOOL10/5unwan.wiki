@@ -14,8 +14,10 @@
 <ul>
   <li><a href="https://docs.google.com/spreadsheets/d/1OUPlYxzyoDNHWfHSkrM8sFl4TvCooJBKD-qbTJW1juc/edit?gid=0#gid=0">📃 Requirements Specification</a></li>
 </ul>
+<ul>
+  <li><a href="https://www.canva.com/design/DAGPGMzMRrw/gfF84wn_4UX1WyJWtqCYyg/edit">📜 PPT</a></li>
+</ul>
 </details>
-
 
 <h1><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki/Team-Rules">🎈 Team Rules</a></h1>
 
