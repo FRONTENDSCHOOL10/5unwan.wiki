@@ -5,15 +5,16 @@
 ## 💻 프로젝트 소개
 
 ## 🫶🏻 팀 소개
-|[용애경](https://github.com/aekyung11)|[김현주](https://github.com/hyesom2)|[윤나래](https://github.com/yun-narae)|[정은선](https://github.com/arayofseonshine)|
-|:---:|:---:|:---:|:---:|
-|<img src="https://github.com/user-attachments/assets/93763a15-52e4-4ab1-9e74-be180cb6000b" width="100">|<img src="https://github.com/user-attachments/assets/ccec3365-5b80-43a8-afce-250f67d88b08" width="100">|<img src="https://github.com/user-attachments/assets/c50472e2-cfbc-4454-8d2b-9b21e7a6f282" width="100">|<img src="https://github.com/user-attachments/assets/6262b01f-253f-4ebc-96f4-a62525947566" width="100">|
-|PO|SM|팀원|팀원|
-
 #### 🚩 팀 목표
 1. 건강 챙기기 
 2. 프로젝트 완성도 
 3. 포기하지 않기
+
+## 🫶🏻 팀원 소개
+|[용애경](https://github.com/aekyung11)|[김현주](https://github.com/hyesom2)|[윤나래](https://github.com/yun-narae)|[정은선](https://github.com/arayofseonshine)|
+|:---:|:---:|:---:|:---:|
+|<img src="https://github.com/user-attachments/assets/93763a15-52e4-4ab1-9e74-be180cb6000b" width="100">|<img src="https://github.com/user-attachments/assets/ccec3365-5b80-43a8-afce-250f67d88b08" width="100">|<img src="https://github.com/user-attachments/assets/c50472e2-cfbc-4454-8d2b-9b21e7a6f282" width="100">|<img src="https://github.com/user-attachments/assets/6262b01f-253f-4ebc-96f4-a62525947566" width="100">|
+|PO|SM|팀원|팀원|
 
 #### 🚩 개인 목표
 ||목표|
