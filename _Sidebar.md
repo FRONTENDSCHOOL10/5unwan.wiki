@@ -19,13 +19,15 @@
 
 <h1><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki/Team-Rules">🎈 Team Rules</a></h1>
 
-<h1><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki/Git-Convention">📕 Git Convention</a></h1>
+<details>
+<summary><h1>📚 Convention</h1></summary>
+<h3><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki/Git-Convention">📗 Git Convention</a></h3>
 <ol>
 <li><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki/Git-convention#-issues">Issues</a></li>
 <li><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki/Git-convention#-git-branch">Git Branch</a></li>
 <li><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki/Git-convention#-git-commit">Git Commit</a></li>
 </ol>
-
+</details>
 
 
 <details>
