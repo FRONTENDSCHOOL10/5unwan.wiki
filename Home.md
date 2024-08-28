@@ -2,7 +2,7 @@
 
 ***
 
-## 프로젝트 소개
+## 💻 프로젝트 소개
 
 ## 🫶🏻 팀원 구성
 |[용애경](https://github.com/aekyung11)|[김현주](https://github.com/hyesom2)|[윤나래](https://github.com/yun-narae)|[정은선](https://github.com/arayofseonshine)|
@@ -51,5 +51,5 @@
 |15|16|17|18|[19](https://github.com/FRONTENDSCHOOL10/5unwan/wiki/2024-09-19%28%EB%AA%A9%29)|[20](https://github.com/FRONTENDSCHOOL10/5unwan/wiki/2024-09-20%28%EA%B8%88%29)|21
 |22|[23](https://github.com/FRONTENDSCHOOL10/5unwan/wiki/2024-09-23%28%EC%9B%94%29)|[24](https://github.com/FRONTENDSCHOOL10/5unwan/wiki/2024-09-24%28%ED%99%94%29)|25|
 
-## 💻 개발 명세서
+## 🗒️ 개발 명세서
 https://docs.google.com/spreadsheets/d/1OUPlYxzyoDNHWfHSkrM8sFl4TvCooJBKD-qbTJW1juc/edit?gid=0#gid=0
