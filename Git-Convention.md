@@ -24,6 +24,10 @@ ex) Settings: vite-react 기본 세팅<html>
 - **feature/기능/ 해당 개발자 이름**
 
 ex) 김현주가 로그인페이지를 만드는 브랜치 : feature/login/kim
+- 애경님 : dragon
+- 현주님 : kim
+- 은선님 : sun
+- 나래님 : yun
 
 ***
 
