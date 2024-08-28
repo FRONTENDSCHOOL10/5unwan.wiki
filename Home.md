@@ -30,7 +30,7 @@
 #### FrameWork
 #### Build
 #### Library  <img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black"> 
-![image](https://github.com/user-attachments/assets/c619fc44-883a-4219-8503-1e3c8727ab60)
+<img src="https://github.com/user-attachments/assets/c619fc44-883a-4219-8503-1e3c8727ab60" height="28">
 
 #### Routing
 #### Code Analysis Tool 
