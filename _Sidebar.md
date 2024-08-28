@@ -1,6 +1,7 @@
 <h1><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki">💪🏻오운완 - 득근득근</a></h1>
 
-<h1>📌 Links</h1>
+<details>
+<summary><h1>📌 Links</h1></summary>
 <ul>
   <li><a href="https://www.notion.so/5-5-ab3a0e8719d346808ab95b5544c3cf0a">🗂️ Notion</a></li>
 </ul>
@@ -10,7 +11,7 @@
 <ul>
   <li><a href="https://www.figma.com/design/Qz5vn2C4qWyOOfHCEMGxxK/%EC%98%A4%EC%9A%B4%EC%99%84_final?node-id=0-1&t=5xzo328xWN89k9pg-0">🖌️ Figma</a></li>
 </ul>
-
+</details>
 
 <h1><a href="https://github.com/FRONTENDSCHOOL10/5unwan/wiki/Team-Rules">🎈 Team Rules</a></h1>
 
