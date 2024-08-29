@@ -15,7 +15,7 @@
   <li><a href="https://www.figma.com/design/Qz5vn2C4qWyOOfHCEMGxxK/%EC%98%A4%EC%9A%B4%EC%99%84_final?node-id=0-1&t=5xzo328xWN89k9pg-0">🖌️ Figma</a></li>
 </ul>
 <ul>
-  <li><a href="https://www.canva.com/design/DAGPGMzMRrw/gfF84wn_4UX1WyJWtqCYyg/edit">📜 PPT</a></li>
+  <li><a href="https://www.canva.com/design/DAGPGMzMRrw/gfF84wn_4UX1WyJWtqCYyg/edit">📜 Design PPT</a></li>
 </ul>
 </details>
 
