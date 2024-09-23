@@ -2,7 +2,7 @@
 
 ***
 
-# 💪🏻득근득근 - https://dgdg-ooo.netlify.app/start
+# 💪🏻득근득근 (배포 주소 : https://dgdg-ooo.netlify.app/start)
 "  당신의 매일의 운동을 간편하게 기록하고, 성취감을 느껴보세요. <br>
 운동 목표 달성을 위한 최고의 동반자, 득근득근과 함께 득근한 하루를 시작하세요!  "
 
