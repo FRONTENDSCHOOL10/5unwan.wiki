@@ -9,7 +9,7 @@
 > URL : https://ounwan.pockethost.io/_/#/login
 > - ID : [test@5unwan.com](mailto:test@5unwan.com)
 > - PW : emrrmsemrrms123
-## 👩‍👩‍👧‍👧 팀 소개
+## 👩‍👩‍👧‍👧 오운완 팀 소개
 #### 🎯 팀 목표
  - ✨건강이 최우선✨
  - 완성도 있는 프로젝트
