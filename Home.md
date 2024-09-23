@@ -5,7 +5,7 @@
 # 💪🏻득근득근 
 "  당신의 매일의 운동을 간편하게 기록하고, 성취감을 느껴보세요. <br>
 운동 목표 달성을 위한 최고의 동반자, 득근득근과 함께 득근한 하루를 시작하세요!  "
-#### 배포 링크 및 테스트 계정
+#### 📎 배포 링크 및 테스트 계정
 > URL : https://ounwan.pockethost.io/_/#/login
 > - ID : [test@5unwan.com](mailto:test@5unwan.com)
 > - PW : emrrmsemrrms123
